@@ -70,4 +70,4 @@ Distribué sous licence MIT. Voir le fichier `LICENSE`.
 
 ## Auteur
 
-Henzo
+A.E.Henoc
